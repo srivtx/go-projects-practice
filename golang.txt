@@ -1,0 +1,2 @@
+go is awesome and cool to do concurrency.
+
