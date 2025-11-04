@@ -1,9 +1,7 @@
 package main
 
 import (
-	"bufio"
 	"fmt"
-	"os"
 )
 
 func say_hello() {
@@ -19,9 +17,11 @@ func main() {
 	// calc_command()
 	// say_hello()
 	// run the clock in its own goroutine so it doesn't block the word counter
-	go get_time()
-	count_word_chunck()
+	// go get_time()
+	// count_word_chunck()
 	// wait for the user to press Enter before exiting so the clock keeps printing
-	fmt.Println("Press Enter to exit")
-	bufio.NewReader(os.Stdin).ReadString('\n')
+	// fmt.Println("Press Enter to exit")
+	// bufio.NewReader(os.Stdin).ReadString('\n')
+
+	main4()
 }
